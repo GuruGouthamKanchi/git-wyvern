@@ -13,8 +13,8 @@
 │  👑 Bonded Rider: Daenerys Targaryen Faction : House Targaryen           │
 │  🔥 Breath Type : Blood-Red Dragonfire                            │
 │  ✨ Growth Stage: Stage 1: Dragon Egg                             │
-│  ⚡ Power Level : 980   XP        Commits : 28    ( 93% to Next Level) │
-│  📈 Growth Bar  : [███████████████░] (93% to Stage 2)           │
+│  ⚡ Power Level : 1015  XP        Commits : 29    ( 96% to Next Level) │
+│  📈 Growth Bar  : [███████████████░] (96% to Stage 2)           │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 > *"The largest and most ferocious of Daenerys's brood. Pitch-black hide with blood-red wing ribbing."*
