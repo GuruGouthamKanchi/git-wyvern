@@ -4,7 +4,7 @@
 ### 🔴 Active Companion: **Drogon** — *The Black Dread Reborn*
 
 <a href="https://github.com/topics/game-of-thrones">
-  <img src="dragons/companion.gif" alt="Drogon Wyvern" width="480"/>
+  <img src="dragons/companion.gif" alt="Drogon Wyvern" width="580"/>
 </a>
 
 ```text
@@ -12,9 +12,9 @@
 │  🐲 Companion   : Drogon         Series  : Game of Thrones           │
 │  👑 Bonded Rider: Daenerys Targaryen Faction : House Targaryen           │
 │  🔥 Breath Type : Blood-Red Dragonfire                            │
-│  ✨ Growth Stage: Stage 1: Dragon Egg                             │
-│  ⚡ Power Level : 1015  XP        Commits : 29    ( 96% to Next Level) │
-│  📈 Growth Bar  : [███████████████░] (96% to Stage 2)           │
+│  ✨ Growth Stage: Stage 2: Hatchling Wyvern (Aerial Patrol)       │
+│  ⚡ Power Level : 1050  XP        Commits : 30    (  0% to Next Level) │
+│  📈 Growth Bar  : [░░░░░░░░░░░░░░░░] (0% to Stage 3)            │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 > *"The largest and most ferocious of Daenerys's brood. Pitch-black hide with blood-red wing ribbing."*
