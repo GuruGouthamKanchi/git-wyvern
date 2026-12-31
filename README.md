@@ -13,8 +13,8 @@
 │  👑 Bonded Rider: Daenerys Targaryen Faction : House Targaryen           │
 │  🔥 Breath Type : Blood-Red Dragonfire                            │
 │  ✨ Growth Stage: Stage 2: Hatchling Wyvern (Aerial Patrol)       │
-│  ⚡ Power Level : 2480  XP        Commits : 56    ( 37% to Next Level) │
-│  📈 Growth Bar  : [██████░░░░░░░░░░] (37% to Stage 3)           │
+│  ⚡ Power Level : 2535  XP        Commits : 57    ( 38% to Next Level) │
+│  📈 Growth Bar  : [██████░░░░░░░░░░] (38% to Stage 3)           │
 └────────────────────────────────────────────────────────────────────────┘
 ```
 > *"The largest and most ferocious of Daenerys's brood. Pitch-black hide with blood-red wing ribbing."*
